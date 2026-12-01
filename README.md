@@ -1,31 +1,31 @@
 # Editorial Engine
 
-An AI-assisted editorial system I developed to turn relevant news, personal perspective, and performance feedback into stronger content.
+### A field report on building a more consistent voice with AI
 
-## The problem
+**Kevin Hein**
 
-AI makes it easy to produce content. Getting it to express a useful, distinctive point of view takes more judgment.
+I saw an opportunity to participate more consistently on LinkedIn, support GIPHY’s visibility, and develop my own voice. I used ChatGPT to help build an editorial workflow, then kept changing it as I learned what worked and what did not.
 
-I built this system to help select stories, develop an argument, edit drafts, and learn from what happens after publishing.
+Posting more often was part of the experiment. So was the discomfort of putting my name behind the work. The dashboard helped organize the effort. The judgment, feedback, and decision to publish stayed with me.
 
-## How it works
+**[Read the field report](docs/field-report.md)**
 
-- Organizes stories for review and weekly planning.
-- Uses my reactions and editorial feedback to revise drafts.
-- Reviews feedback in context instead of simply inserting it into the copy.
-- Brings analytics into the next round of editorial decisions.
-- Keeps final selection, judgment, and publishing with me.
+Over the nine-week reporting period, my account recorded approximately **35,500 impressions, 580 engagements, and 90 new follower additions**. These are observed account results, not measured lift attributable to the system. [Measurement notes](docs/measurement.md) explain the scope.
 
-## What I’m learning
+## Make the approach your own
 
-Reach and meaningful engagement can point in different directions. One successful post does not establish a formula, and more polished writing does not always mean a stronger idea.
+Start with what you want to accomplish, choose subjects where you can contribute, publish often enough to learn, and use the response to improve the next attempt.
 
-The ongoing work is improving how the system supports judgment while preserving an individual voice.
+The [adaptation guide](templates/your-experiment.md) can be used by an individual or adapted for a team. It does not require this application or a particular AI provider.
 
-## My contribution
+```mermaid
+flowchart LR
+  A[Choose a purpose] --> B[Develop your perspective]
+  B --> C[Review and publish]
+  C --> D[Listen and adjust]
+  D --> B
+```
 
-I defined the purpose, workflow, editorial standards, and feedback process. AI coding tools helped implement the application.
+This repository documents an experiment. It does not distribute the application or connect to LinkedIn. The code, prompts, private editorial notes, unpublished drafts, and raw analytics are not included. Final approval and posting in my experiment were manual.
 
-## Project status
-
-A working personal tool being prepared for public demonstration. This repository currently contains the project overview.
+[Related projects and context](docs/further-reading.md)
